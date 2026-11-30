@@ -245,8 +245,8 @@
       "file": "verified-new-fandoms.json",
       "series": 244,
       "items": 1150,
-      "photos": 217,
-      "missingPhotos": 933,
+      "photos": 259,
+      "missingPhotos": 891,
       "invalidSeries": 0,
       "duplicateUrls": 0,
       "partialSeries": 81
@@ -286,8 +286,8 @@
     "verifiedSeriesRecords": 2097,
     "partialSeriesRecords": 216,
     "releaseRecords": 27403,
-    "photoRecords": 26293,
-    "missingPhotoRecords": 1110,
+    "photoRecords": 26335,
+    "missingPhotoRecords": 1068,
     "crossFeedOverlappingSourceUrls": 2930,
     "distinctSourceUrls": 22999
   },
@@ -430,7 +430,7 @@
     "other": {
       "series": 873,
       "items": 12158,
-      "photos": 11068
+      "photos": 11110
     },
     "other-figures": {
       "series": 293,
