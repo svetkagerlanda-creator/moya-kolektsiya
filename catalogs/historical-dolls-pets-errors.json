@@ -1,17 +1,17 @@
 {
-  "indexed": 422,
-  "selected": 1,
-  "verified": 422,
-  "items": 7471,
-  "photos": 7471,
+  "indexed": 423,
+  "selected": 2,
+  "verified": 423,
+  "items": 7475,
+  "photos": 7475,
   "missingIndividualPhotos": 0,
   "partialSeries": 1,
   "remainingUnscanned": 0,
   "byFandom": {
     "bratz": {
-      "indexedSeries": 70,
-      "savedSeries": 70,
-      "savedItems": 399,
+      "indexedSeries": 71,
+      "savedSeries": 71,
+      "savedItems": 403,
       "unscannedSeries": [],
       "partialSeries": []
     },

@@ -173,9 +173,9 @@
     },
     {
       "file": "verified-historical-dolls-pets.json",
-      "series": 422,
-      "items": 7471,
-      "photos": 7471,
+      "series": 423,
+      "items": 7475,
+      "photos": 7475,
       "missingPhotos": 0,
       "invalidSeries": 0,
       "duplicateUrls": 0,
@@ -283,13 +283,13 @@
     }
   ],
   "totals": {
-    "verifiedSeriesRecords": 2097,
+    "verifiedSeriesRecords": 2098,
     "partialSeriesRecords": 216,
-    "releaseRecords": 27403,
-    "photoRecords": 26335,
+    "releaseRecords": 27407,
+    "photoRecords": 26339,
     "missingPhotoRecords": 1068,
     "crossFeedOverlappingSourceUrls": 2930,
-    "distinctSourceUrls": 22999
+    "distinctSourceUrls": 23003
   },
   "sourceRoots": {
     "basic-fun": {
@@ -428,9 +428,9 @@
       "photos": 46
     },
     "other": {
-      "series": 873,
-      "items": 12158,
-      "photos": 11110
+      "series": 874,
+      "items": 12162,
+      "photos": 11114
     },
     "other-figures": {
       "series": 293,
